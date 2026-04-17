@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Store</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fonte -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="Mega.jpeg">
+            <span>Mega Store</span>
+        </div>
+
+        <nav>
+            <a href="#">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#catalogo">Mais vendidos</a>
+            <a href="#assistencia">Assistência</a>
+        </nav>
+
+        <button onclick="abrirWhats()">Orçamento</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Seu celular novo começa aqui</h1>
+            <p>iPhones, Xiaomi e assistência técnica especializada com garantia.</p>
+            <button onclick="abrirWhats()">Fazer orçamento</button>
+        </div>
+
+        <img src="Mega.jpeg">
+    </section>
+
+
+    </section>
+
+    <!-- MAIS VENDIDOS -->
+    <section id="catalogo" class="catalogo">
+        <h2>🔥 Mais Vendidos</h2>
+
+        <div class="produtos-destaque">
+
+            <!-- PRODUTO 1 -->
+            <div class="produto-destaque">
+                <img src="icons/Iphone1.png" alt="iPhone 17 Pro Max">
+
+                <div class="info">
+                    <h3>iPhone 17</h3>
+                    <p class="preco">R$ 17.199,00</p>
+
+                    <ul class="ficha">
+                        <li>📱 Tela: 6.1”</li>
+                        <li>⚡ A13 Bionic</li>
+                        <li>📸 Câmera dupla</li>
+                        <li>🔋 Alta duração</li>
+                    </ul>
+
+                    <button onclick="abrirWhats()">Compre aqui</button>
+                </div>
+            </div>
+
+            <!-- PRODUTO 2 -->
+            <div class="produto-destaque">
+                <img src="icons/Iphone16.jpeg" alt="iPhone 16 Pro Max">
+
+                <div class="info">
+                    <h3>iPhone 16 Pro Max</h3>
+                    <p class="preco">R$ 6.999,00</p>
+
+                    <ul class="ficha">
+                        <li>📱 Titânio natural</li>
+                        <li>⚡ Memória: 256GB</li>
+                        <li>📸 Câmera traseira principal: 48 Mpx</li>
+                        <li>🔋 Bateria avançada</li>
+                    </ul>
+
+                    <button onclick="abrirWhats()">Compre aqui</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ASSISTÊNCIA -->
+    <!-- ASSISTÊNCIA -->
+    <section class="assistencia" id="assistencia">
+
+        <h2>🛠️ Assistência Técnica Especializada</h2>
+
+        <div class="assistencia-grid">
+
+            <!-- CARD 1 -->
+            <div class="assistencia-card">
+                <img src="icons/bateria.png" alt="Troca de tela">
+
+                <div class="assistencia-info">
+                    <h3>Troca de Bateria</h3>
+                    <p>Substituição rápida com peças de alta qualidade.</p>
+                    <button onclick="abrirWhats()">Solicitar</button>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="assistencia-card">
+                <img src="icons/tela1.png" alt="Tela">
+
+                <div class="assistencia-info">
+                    <h3>Troca de Tela</h3>
+                    <p>Mais autonomia e desempenho para seu aparelho.</p>
+                    <button onclick="abrirWhats()">Solicitar</button>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="assistencia-card">
+                <img src="icons/Vidro.png" alt="Software">
+
+                <div class="assistencia-info">
+                    <h3>Troca de Vidro de Camêra</h3>
+                    <p>Correção de erros, travamentos e atualização.</p>
+                    <button onclick="abrirWhats()">Solicitar</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    </section>
+
+    <!-- CLIENTES -->
+    <section id="clientes" class="clientes">
+
+        <h2>💬 O que nossos clientes dizem</h2>
+
+        <div class="clientes-grid">
+
+            <div class="cliente-card">
+                <img src="icons/ps4.png">
+
+                <div class="cliente-info">
+                    <h2>João Pedro</h2>
+                    <p class="avaliacao">⭐⭐⭐⭐⭐</p>
+                    <p>Atendimento rápido e confiável.</p>
+                    <p>CLIENTE NÃO PERDEU TEMPO!</p>
+                    <p>Já entrou em contato com a gente atrás de um PS4 seminovo, e com poucos dias já foi chamado
+                        novamente para vir buscar</p>
+                </div>
+            </div>
+
+            <div class="cliente-card">
+                <img src="icons/amigo2.png">
+
+                <div class="cliente-info">
+                    <h3>João Pedro</h3>
+                    <p class="avaliacao">⭐⭐⭐⭐⭐</p>
+                    <p>Produto chegou perfeito, recomendo!</p>
+                </div>
+            </div>
+
+            <div class="cliente-card">
+                <img src="icons/amigo3.png">
+
+                <div class="cliente-info">
+                    <h3>Palhaço do Circo Los Campellos </h3>
+                    <p class="avaliacao">⭐⭐⭐⭐⭐</p>
+                    <p>Ótimo atendimento e suporte.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CTA -->
+        <section class="cta">
+
+            <!-- SELO -->
+            <span class="badge">🔥 PROMOÇÃO</span>
+
+            <div class="cta-content">
+                <h2>Solicite agora seu orçamento</h2>
+
+                <!-- CONTADOR -->
+                <p class="contador">Oferta termina em: <span id="tempo"></span></p>
+
+                <button onclick="abrirWhats()">Chamar no WhatsApp</button>
+            </div>
+
+            <!-- IMAGEM -->
+            <div class="cta-images">
+                <img src="icons/davi.png" class="img1">
+                <img src="assistencia.jpeg" class="img2">
+            </div>
+
+        </section>
+
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>© Mega Store - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
